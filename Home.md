@@ -2,7 +2,7 @@
 
 
 ## Introduction
-This project implements a flatfile database using the EEPROM Memory for use in embedded systems to store non volatile data. This project demonstrates how a flatfile structure can be used for this purpose and provides APIs.
+This project implements a flatfile database using the EEPROM Memory for use in embedded systems to store non volatile data. This project demonstrates how a [flatfile structure](https://github.com/Mrunmoy/EEPROM_Database/wiki/Flatfile-Structure) can be used for this purpose and provides APIs.
 
 ## Files
 1.  `porting.h`
