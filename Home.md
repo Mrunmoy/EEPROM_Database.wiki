@@ -39,6 +39,8 @@ This project implements a flatfile database using the EEPROM Memory for use in e
  
 7. `factory_defaults.c`
 
-    This file implements the ReinitFactorySettings() API for re initializing the EEPROM Flat file database with Factory Defaults. You can modify this to include any Factory Default Settings here.
+    This file implements the `ReinitFactorySettings()` API for re initializing the EEPROM Flat file database with Factory Defaults. You can modify this to include any Factory Default Settings here.
 
 8. `test.c`
+
+    This file implements sample functions to test and demonstrate the use of the EEPROM APIs.
