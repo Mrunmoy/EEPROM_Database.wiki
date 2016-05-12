@@ -15,7 +15,7 @@ This project implements a [flatfile](https://en.wikipedia.org/wiki/Flat_file_dat
 
 3.  `database.h`
 
-     This file defines the flat file structures to be used in the database.
+     This file defines the [flatfile structure](https://github.com/Mrunmoy/EEPROM_Database/wiki/Flatfile-Structure) to be used in the database.
 
 4. `EEPROM_Mapping.h`
 
